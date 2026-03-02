@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushal V Achar | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --text: #c9d1d9;
+    --accent: #58a6ff;
+    --border: #30363d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    color: white;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: var(--accent);
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+.buttons a {
+    text-decoration: none;
+    margin: 10px;
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.buttons a:hover {
+    background: var(--accent);
+    color: black;
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h2 {
+    color: white;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.skills span {
+    display: inline-block;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    margin: 8px 8px 0 0;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.card p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.card a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 0.9rem;
+    color: #8b949e;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hey, I'm Kushal V Achar</h1>
+    <p>Cybersecurity | Blockchain | Android Developer | MERN | DSA in Java</p>
+
+    <div class="buttons">
+        <a href="mailto:kushalv1306@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/kushal-v-achar-796049317/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/kushalvachar2006" target="_blank">GitHub</a>
+    </div>
+</header>
+
+<section>
+    <h2>🚀 About Me</h2>
+    <p>
+        Software Developer with experience in Android development and full-stack applications.
+        Currently specializing in Cybersecurity and Blockchain with a strong focus on secure system design.
+        Actively strengthening Data Structures & Algorithms using Java.
+    </p>
+</section>
+
+<section>
+    <h2>🧠 Core Skills</h2>
+    <div class="skills">
+        <span>Android Development</span>
+        <span>Java</span>
+        <span>Kotlin</span>
+        <span>MERN Stack</span>
+        <span>MongoDB</span>
+        <span>Express.js</span>
+        <span>React.js</span>
+        <span>Node.js</span>
+        <span>Firebase</span>
+        <span>Docker</span>
+        <span>Cloud</span>
+        <span>Cybersecurity</span>
+        <span>Blockchain</span>
+        <span>DSA</span>
+    </div>
+</section>
+
+<section>
+    <h2>📌 Featured Projects</h2>
+    <div class="projects">
+
+        <div class="card">
+            <h3>VEXT_APP</h3>
+            <p>Messaging & calling app built with Android Studio and Firebase with WebRTC integration.</p>
+            <a href="https://github.com/kushalvachar2006/VEXT_APP" target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>EventsHub</h3>
+            <p>Modern event management platform built using React, Node.js, MongoDB & Cloudinary.</p>
+            <a href="https://events-hub-kva.netlify.app/" target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>Backend Projects</h3>
+            <p>Weather App, Image Classification Model & OCR Web App using TensorFlow & Tesseract.</p>
+            <a href="https://github.com/kushalvachar2006/backend_projects" target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>RealTime Chat App</h3>
+            <p>Full-stack real-time chat application using MERN & Socket.io.</p>
+            <a href="https://realtime-chatapp-kva.netlify.app/" target="_blank">View Project →</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Kushal V Achar <br>
+    "All Big Things start from Small Beginnings..."
+</footer>
+
+</body>
+</html>
